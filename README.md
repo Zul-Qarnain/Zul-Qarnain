@@ -178,9 +178,23 @@ status    : building, breaking, rebuilding
 
   <br><br>
 
-  <a href="https://gitfut.com/Zul-Qarnain">
-    <img src="https://gitfut.com/Zul-Qarnain.png" width="350" alt="My GitFut card" />
-  </a>
+  <table style="border: none;">
+    <tr>
+      <td align="center" valign="top" style="border: none;">
+        <a href="https://gitscore.live/Zul-Qarnain">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/Zul-Qarnain?style=card&theme=dark" />
+            <img src="https://gitscore.live/api/badge/Zul-Qarnain?style=card" width="350" alt="GitScore for Zul-Qarnain" />
+          </picture>
+        </a>
+      </td>
+      <td align="center" valign="top" style="border: none;">
+        <a href="https://gitfut.com/Zul-Qarnain">
+          <img src="https://gitfut.com/Zul-Qarnain.png" width="350" alt="My GitFut card" />
+        </a>
+      </td>
+    </tr>
+  </table>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
