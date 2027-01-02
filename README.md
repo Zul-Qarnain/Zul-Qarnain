@@ -131,6 +131,22 @@ status    : building, breaking, rebuilding
   <a href="https://github.com/Zul-Qarnain/RentalSystemUI">
     <img height="165" src="https://github-readme-stats.shion.dev/api/pin/?username=Zul-Qarnain&repo=RentalSystemUI&theme=dark&hide_border=false" />
   </a>
+  <br><br>
+  <a href="https://github.com/Zul-Qarnain/scholara">
+    <img height="165" src="https://github-readme-stats.shion.dev/api/pin/?username=Zul-Qarnain&repo=scholara&theme=dark&hide_border=false" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Zul-Qarnain/archbridge">
+    <img height="165" src="https://github-readme-stats.shion.dev/api/pin/?username=Zul-Qarnain&repo=archbridge&theme=dark&hide_border=false" />
+  </a>
+  <br><br>
+  <a href="https://github.com/Zul-Qarnain/blood-instructor">
+    <img height="165" src="https://github-readme-stats.shion.dev/api/pin/?username=Zul-Qarnain&repo=blood-instructor&theme=dark&hide_border=false" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Zul-Qarnain/ddplot">
+    <img height="165" src="https://github-readme-stats.shion.dev/api/pin/?username=Zul-Qarnain&repo=ddplot&theme=dark&hide_border=false" />
+  </a>
 </div>
 
 <br>
